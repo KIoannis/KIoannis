@@ -5,8 +5,6 @@
 
 <br />
 
-<img align="right" src="assets/gitvid.gif" width="267" height="150" alt="Looping video animation" />
-
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="30" height="30" />
   &nbsp;&nbsp;
@@ -16,7 +14,7 @@
 </div>
 
 <br />
-<br clear="both" />
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KIoannis/KIoannis/output/github-snake-dark.svg" />
